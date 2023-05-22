@@ -12,3 +12,5 @@ The interrupt has two phases:
 The interrupt window is an undecorated, always-on-top window in the screen center, and can only be hidden by a user interaction. It includes a timer running 20 seconds or longer, depending on the settings, and can only be hidden after that timer is finished.
 ### Hiding the Interrupt Window
 The interrupt window can only be hidden after the timer has run out, either by pressing the `Done` button (only visible after the timer has finished) or by pressing `Esc`.
+* Hiding the window – once the timer has run out – should be as easy and seamless as possible. Pressing `Esc`, `Space` or `Enter` should all cause it to close, as should pressing a big close button.
+* This can be achieved by requesting focus for the close button.
